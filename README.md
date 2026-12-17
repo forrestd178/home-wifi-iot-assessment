@@ -4,7 +4,7 @@ This project is a security assessment of my own home network, including its rout
 
 Final project for CompTIA PenTest+ (PT0-003), Lewis-Clark State College, December 2026.
 
-**Demo video:** VIDEO_LINK_HERE
+**Demo video:** https://youtu.be/2UkUjCFl0B8
 
 **Full report:** [report/Home_WiFi_and_IoT_Security_Assessment.pdf](report/Home_WiFi_and_IoT_Security_Assessment.pdf)
 
@@ -63,4 +63,4 @@ See [lab-setup/README.md](lab-setup/README.md) to repeat the scans. Only scan ne
 
 ## AI use
 
-I used Claude, an AI assistant made by Anthropic, to help plan the project, write commands and the script, interpret results, and draft the report and these files. I ran the scans, checked the results, and made the changes myself. The report has more detail.
+I used Claude, an AI assistant made by Anthropic, to help plan the project, write commands, interpret results, and draft the report. I ran the scans, checked the results, and made the changes myself. The report has more detail.
