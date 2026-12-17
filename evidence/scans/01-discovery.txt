@@ -1,0 +1,61 @@
+# Nmap 7.993 scan initiated Wed Dec 16 17:16:10 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sn -oN 01-discovery.txt 192.168.4.0/22
+Nmap scan report for 192.168.4.1
+Host is up (0.011s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (eero)
+Nmap scan report for 192.168.4.10
+Host is up (0.0080s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (TP-Link Systems)
+Nmap scan report for 192.168.4.20
+Host is up (0.011s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Proxmox Server Solutions GmbH)
+Nmap scan report for 192.168.4.22
+Host is up (0.15s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (GE Lighting)
+Nmap scan report for 192.168.4.23
+Host is up (0.14s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Roku)
+Nmap scan report for 192.168.4.25
+Host is up (0.13s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (GE Lighting)
+Nmap scan report for 192.168.4.26
+Host is up (0.13s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Samsung Electronics)
+Nmap scan report for 192.168.4.29
+Host is up (1.3s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Nintendo)
+Nmap scan report for 192.168.4.31
+Host is up (0.15s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Unknown)
+Nmap scan report for 192.168.4.64
+Host is up (0.17s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Private)
+Nmap scan report for 192.168.4.73
+Host is up (0.10s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Private)
+Nmap scan report for 192.168.4.137
+Host is up (1.1s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Unknown)
+Nmap scan report for 192.168.4.141
+Host is up (0.048s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Proxmox Server Solutions GmbH)
+Nmap scan report for 192.168.4.167
+Host is up (0.034s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Unknown)
+Nmap scan report for 192.168.4.185
+Host is up (0.0070s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (eero)
+Nmap scan report for 192.168.4.186
+Host is up (0.010s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Proxmox Server Solutions GmbH)
+Nmap scan report for 192.168.4.187
+Host is up (0.24s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Ring)
+Nmap scan report for 192.168.4.194
+Host is up (0.042s latency).
+MAC Address: XX:XX:XX:XX:XX:XX (Canon)
+Nmap scan report for 192.168.4.198
+Host is up.
+MAC Address: XX:XX:XX:XX:XX:XX (ASRock Incorporation)
+Nmap scan report for 192.168.4.28
+Host is up.
+# Nmap done at Wed Dec 16 17:17:14 2026 -- 1024 IP addresses (20 hosts up) scanned in 64.57 seconds

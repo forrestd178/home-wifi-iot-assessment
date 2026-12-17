@@ -1,0 +1,19 @@
+# Original scans and captures, which contain private data
+raw/
+scan-output/
+*.pcap
+*.pcapng
+
+# Drafts
+*.docx
+*.pptx
+
+# Secrets
+.env
+*.key
+*.pem
+
+# System files
+Thumbs.db
+.DS_Store
+desktop.ini
